@@ -1,0 +1,4 @@
+- [x] All 8 feeds (`med-*` and `fac-*`) tested in one Wokwi project.
+- [x] `sketch.ino` and `diagram.json` included with no exposed API key.
+- [x] Dashboard and Serial Monitor screenshots included.
+- [x] Repository is Public and accessible without login.
