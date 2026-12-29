@@ -1,3 +1,0 @@
-- Disabled `dual-role-iot-monitoring.med-alert` feed rejected MQTT writes; switched to flat feeds incrementally.
-- Passive vs. active buzzer check on GPIO 27 resolved silent alert output.
-- Reduced publish lag using delta publishing, immediate alert updates, and a 45s heartbeat within Adafruit IO free-tier limits.
