@@ -1,3 +1,0 @@
-- Simulated sensors use Wokwi potentiometers (GPIO 34, 35, 32, 33, 39) and DHT22 (GPIO 4).
-- Credentials are scrubbed (`YOUR_AIO_KEY`) in the repository.
-- Project 2 feeds are archived here before deleting them on Adafruit IO to free slots for later projects.
